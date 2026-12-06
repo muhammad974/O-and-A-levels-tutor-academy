@@ -1063,6 +1063,28 @@ a.ct-qi:hover{transform:translateY(-5px);border-color:var(--teal);box-shadow:0 2
 .il:hover{color:var(--navy);text-decoration-color:var(--teal)}
 .wl-l .il,.ab-mis .il,.ab-vis .il,.sv .il{color:#99f6e4;text-decoration-color:rgba(153,246,228,.6)}
 .wl-l .il:hover,.ab-mis .il:hover,.ab-vis .il:hover{color:#fff}
+
+/* ===== Tuition dropdown ===== */
+.dd{position:relative}
+nav a.l.dd-t::after{display:inline-block;content:"\f078";font:900 .6rem "Font Awesome 6 Free";position:static;width:auto;height:auto;background:none;margin-left:2px;transition:transform .3s}
+.dd.dd-open .dd-t::after{transform:rotate(180deg)}
+.dd-m a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:16px;color:var(--navy);transition:background .25s}
+.dd-m a:hover,.dd-m a.cur{background:var(--tint)}
+.dd-m a i{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--tint);color:var(--teal)}.dd-m a:hover i,.dd-m a.cur i{background:#fff}
+.dd-m b{display:block;font:800 .95rem var(--hd)}.dd-m small{display:block;color:var(--mute);font-size:.78rem;font-weight:600;white-space:nowrap}
+@media(min-width:961px){
+.dd-m{position:absolute;top:calc(100% + 14px);left:50%;min-width:268px;display:grid;gap:4px;padding:10px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 24px 50px rgba(6,52,91,.2);opacity:0;visibility:hidden;transform:translate(-50%,10px);transition:opacity .25s,transform .3s,visibility .25s;z-index:5}
+.dd-m::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.dd:hover .dd-m,.dd:focus-within .dd-m,.dd.dd-open .dd-m{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dd:hover .dd-t::after,.dd:focus-within .dd-t::after{transform:rotate(180deg)}
+}
+@media(max-width:960px){
+header nav ul#menu a.l.dd-t::after{content:"\f078";font-size:.7rem}
+#menu .dd.dd-open .dd-t::after{transform:rotate(180deg)}
+#menu .dd-m{display:none;margin:8px 0 2px 20px;padding-left:12px;border-left:2px dashed #cfe3e6;gap:6px}
+#menu .dd.dd-open .dd-m{display:grid}
+#menu .dd-m a{background:#fff;border:1px solid #e3edf1}
+}
 </style>
 </head>
 <body>
@@ -1079,6 +1101,7 @@ a.ct-qi:hover{transform:translateY(-5px);border-color:var(--teal);box-shadow:0 2
     <li class="mh"><b>Menu</b><span>Learn • Improve • Succeed</span></li>
     <li><a class="l" href="index.html" title="O Level, A Level &amp; IGCSE Home Tutors in Karachi"><i class="fa-solid fa-house"></i>Home</a></li>
     <li><a class="l" href="about.html" title="About O/A Level Home Tutor Academy"><i class="fa-solid fa-graduation-cap"></i>About Us</a></li>
+    <li class="dd"><a class="l dd-t" href="#" role="button" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-book-open-reader"></i>Tuition</a><div class="dd-m"><a href="o-level-tutors-karachi.html" title="O Level Tutors in Karachi"><i class="fa-solid fa-book"></i><span><b>O Level Tutors</b><small>Cambridge O Level &middot; Ages 14&ndash;16</small></span></a><a href="a-level-tutors-karachi.html" title="A Level Tutors in Karachi"><i class="fa-solid fa-graduation-cap"></i><span><b>A Level Tutors</b><small>AS &amp; A2 &middot; Home or online</small></span></a><a href="igcse-tutors-karachi.html" title="IGCSE Tutors in Karachi"><i class="fa-solid fa-globe"></i><span><b>IGCSE Tutors</b><small>Core &amp; Extended &middot; Home or online</small></span></a></div></li>
     <li><a class="l" href="contact.html" title="Contact us and request a home tutor"><i class="fa-solid fa-envelope-open-text"></i>Contact Us</a></li>
     <li class="mf"><a class="wm wal" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a><a class="cm" href="tel:+923186453611" aria-label="Call the academy"><i class="fa-solid fa-phone"></i></a><span class="loc"><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</span></li>
     <span class="ind" id="ind" aria-hidden="true"></span>
@@ -1545,7 +1568,7 @@ a.ct-qi:hover{transform:translateY(-5px);border-color:var(--teal);box-shadow:0 2
     <p class="d">Professional O Level, A Level and IGCSE home tuition services in Karachi.</p>
     <!-- Social links: add only verified client-supplied URLs here -->
    </div>
-   <div><h3>Explore</h3><ul><li><a class="ft-lk" href="index.html">Home<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="about.html">About Us<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="contact.html">Contact Us<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="contact.html" title="Request a home tutor in Karachi">Request a Tutor<i class="fa-solid fa-arrow-right"></i></a></li></ul></div>
+   <div><h3>Explore</h3><ul><li><a class="ft-lk" href="index.html">Home<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="about.html">About Us<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="contact.html">Contact Us<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="o-level-tutors-karachi.html" title="O Level tutors in Karachi">O Level Tutors<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="a-level-tutors-karachi.html" title="A Level tutors in Karachi">A Level Tutors<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="igcse-tutors-karachi.html" title="IGCSE tutors in Karachi">IGCSE Tutors<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="contact.html" title="Request a home tutor in Karachi">Request a Tutor<i class="fa-solid fa-arrow-right"></i></a></li></ul></div>
    <div><h3>Tuition Services</h3><ul><li><a class="ft-lk" href="https://wa.me/923186453611?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%3A%20O%20Level%20Home%20Tuition%20in%20Karachi." target="_blank" rel="noopener">O Level Home Tuition<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="https://wa.me/923186453611?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%3A%20A%20Level%20Home%20Tuition%20in%20Karachi." target="_blank" rel="noopener">A Level Home Tuition<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="https://wa.me/923186453611?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%3A%20IGCSE%20Home%20Tuition%20in%20Karachi." target="_blank" rel="noopener">IGCSE Home Tuition<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="https://wa.me/923186453611?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%3A%20One-to-One%20Home%20Tuition%20in%20Karachi." target="_blank" rel="noopener">One-to-One Home Tuition<i class="fa-solid fa-arrow-right"></i></a></li><li><a class="ft-lk" href="https://wa.me/923186453611?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%3A%20Cambridge%20Exam%20Preparation%20in%20Karachi." target="_blank" rel="noopener">Cambridge Exam Preparation<i class="fa-solid fa-arrow-right"></i></a></li></ul></div>
    <div><h3>Get in Touch</h3><div class="ft-ct">
     <a class="wa-i wal" href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>WhatsApp: 0318 6453611</a>
@@ -1719,7 +1742,7 @@ menu.addEventListener("click",function(e){if(e.target.closest("a"))closeMenu()})
 /* ===== Header scroll effect ===== */
 var hdr=$("#hdr");
 var ind=$("#ind"),bar=$("#bar");
-function moveInd(){var a=$("nav a.l.on");if(a&&ind){ind.style.width=a.offsetWidth+"px";ind.style.transform="translateX("+(a.offsetLeft-5)+"px)"}}
+function moveInd(){var a=$("nav a.l.on");if(a&&ind){var u=a.closest("ul").getBoundingClientRect(),r=a.getBoundingClientRect();ind.style.width=r.width+"px";ind.style.transform="translateX("+(r.left-u.left-5)+"px)"}}
 window.addEventListener("resize",moveInd);window.addEventListener("load",moveInd);
 function onScroll(){hdr.classList.toggle("sc",window.scrollY>30);var h=document.documentElement.scrollHeight-innerHeight;if(bar)bar.style.transform="scaleX("+(h>0?Math.min(scrollY/h,1):0)+")"}
 window.addEventListener("scroll",onScroll,{passive:true});onScroll();
@@ -1731,7 +1754,7 @@ function route(){
  var h=PAGE;
  views.forEach(function(v){$("#v-"+v).classList.toggle("on",v===h)});
  var el=$("#v-"+h);document.title=el.dataset.title.replace(/&amp;/g,"&");metaDesc.setAttribute("content",el.dataset.desc);
- document.querySelectorAll("nav a.l").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")===files[h])});
+ document.querySelectorAll("nav a.l").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")===files[h])});var ddt=$(".dd-t");if(ddt)ddt.classList.toggle("on",h==="olevel"||h==="alevel"||h==="igcse");document.querySelectorAll(".dd-m a").forEach(function(a){a.classList.toggle("cur",a.getAttribute("href")===files[h])});
  window.scrollTo(0,0);closeMenu();animateView(el);moveInd();
 }
 
@@ -1855,5 +1878,9 @@ h.addEventListener("click",function(e){if(e.target===h&&m.classList.contains("op
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.classList.contains("open")){b.click();b.focus()}});
 })();
 </script>
+<script>(function(){var li=document.querySelector("li.dd");if(!li)return;var t=li.querySelector(".dd-t");function set(o){li.classList.toggle("dd-open",o);t.setAttribute("aria-expanded",o)}
+t.addEventListener("click",function(e){e.preventDefault();set(!li.classList.contains("dd-open"))});
+document.addEventListener("click",function(e){if(!li.contains(e.target))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)})})();</script>
 </body>
 </html>
