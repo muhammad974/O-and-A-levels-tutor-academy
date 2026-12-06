@@ -1170,6 +1170,7 @@ header nav ul#menu a.l.dd-t::after{content:"\f078";font-size:.7rem}
 #menu .dd-m{display:none;margin:8px 0 2px 20px;padding-left:12px;border-left:2px dashed #cfe3e6;gap:6px}
 #menu .dd.dd-open .dd-m{display:grid}
 #menu .dd-m a{background:#fff;border:1px solid #e3edf1}
+#menu .dd-m a.cur{background:var(--tint);border-color:var(--teal)}
 }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you offer both home tutors and online tutors?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can ask for a home tutor in Karachi or an online tutor."}}, {"@type": "Question", "name": "How do I get an O Level tutor?", "acceptedAnswer": {"@type": "Answer", "text": "Contact us with your subjects, class, area and timings. We will arrange a suitable tutor for you."}}, {"@type": "Question", "name": "Who teaches my child?", "acceptedAnswer": {"@type": "Answer", "text": "The tutor we arrange teaches your child directly, in their own way and at the schedule you agree on."}}, {"@type": "Question", "name": "Can I get tutors for more than one subject?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tell us all the subjects you need, and we will arrange tutors accordingly."}}, {"@type": "Question", "name": "Can private candidates ask for a tutor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Whether your child studies in a school or is a private candidate, tell us what you need."}}, {"@type": "Question", "name": "How much do tutors charge?", "acceptedAnswer": {"@type": "Answer", "text": "Fees depend on the subject, the level and whether you choose home or online classes. Contact us for details."}}, {"@type": "Question", "name": "What is the difference between O Level and IGCSE?", "acceptedAnswer": {"@type": "Answer", "text": "Both are Cambridge qualifications at the same level. IGCSE can include practical or coursework parts in some subjects, while O Level is mainly exam-based. Read more on our IGCSE page."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://oandalevelhometutoracademy.com/"}, {"@type": "ListItem", "position": 2, "name": "O Level Tutors in Karachi", "item": "https://oandalevelhometutoracademy.com/o-level-tutors-karachi.html"}]}]}</script>
@@ -1868,7 +1869,7 @@ document.querySelectorAll(".fq").forEach(function(box){
 var menu=$("#menu"),burger=$("#burger");
 function closeMenu(){menu.classList.remove("open");burger.setAttribute("aria-expanded","false");burger.innerHTML='<i class="fa-solid fa-bars"></i>'}
 burger.addEventListener("click",function(){var o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.innerHTML=o?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>'});
-menu.addEventListener("click",function(e){if(e.target.closest("a"))closeMenu()});
+menu.addEventListener("click",function(e){if(e.target.closest("a:not(.dd-t)"))closeMenu()});
 
 /* ===== Header scroll effect ===== */
 var hdr=$("#hdr");
